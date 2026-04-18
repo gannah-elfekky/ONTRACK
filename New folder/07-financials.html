@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>07 — Financials | ONTRACK Report</title>
+<link rel="stylesheet" href="shared.css">
+</head>
+<body>
+<div class="page-shell">
+  <nav class="sidebar" id="sidebar"></nav>
+  <div class="main-content">
+    <div class="page-header">
+      <div class="section-eyebrow">Section 07 — Finance</div>
+      <h1>Financial Overview<br>&amp; Projections</h1>
+      <p class="subtitle">May–December 2026 burn rate, startup capital requirements, salary model, revenue forecast, and breakeven scenarios.</p>
+    </div>
+
+    <div class="content-body">
+
+      <div class="callout gold">
+        <div class="callout-title">Assumptions</div>
+        <p>All EGP figures assume an exchange rate of approximately 50 EGP/USD. Average salary assumption: EGP 20,000/month per staff member as a blended base (some roles higher, some lower). Team: 7 people at launch. USD costs converted to EGP at prevailing rate. Financial model covers May–December 2026 (8 months = Phase 1).</p>
+      </div>
+
+      <h2>7.1 Monthly Operating Costs — Phase 1</h2>
+
+      <table class="report-table">
+        <tr>
+          <th>Cost Category</th>
+          <th>Monthly (EGP)</th>
+          <th>Monthly (USD)</th>
+          <th>Notes</th>
+        </tr>
+        <tr>
+          <td><strong>Salaries — 7 staff × EGP 20K avg</strong></td>
+          <td>EGP 140,000</td>
+          <td>~$2,800</td>
+          <td>Blended rate. BIM dev and full-stack may be higher; tester part-time is lower. Adjust per hire.</td>
+        </tr>
+        <tr>
+          <td><strong>Cloud Hosting (AWS/Azure)</strong></td>
+          <td>EGP 15,000</td>
+          <td>~$300</td>
+          <td>MVP stage — minimal infrastructure. Scale monthly as client count grows.</td>
+        </tr>
+        <tr>
+          <td><strong>SaaS Subscriptions (tools)</strong></td>
+          <td>EGP 20,000</td>
+          <td>~$400</td>
+          <td>GitHub, Figma, HubSpot, Notion, AI tools, monitoring, email</td>
+        </tr>
+        <tr>
+          <td><strong>Marketing &amp; Content</strong></td>
+          <td>EGP 10,000</td>
+          <td>~$200</td>
+          <td>LinkedIn ads, design assets, content creation tools. Minimal at Phase 1 — mostly organic.</td>
+        </tr>
+        <tr>
+          <td><strong>Legal &amp; Compliance</strong></td>
+          <td>EGP 5,000</td>
+          <td>~$100</td>
+          <td>Contract template review, entity maintenance, IP registration</td>
+        </tr>
+        <tr>
+          <td><strong>Miscellaneous / Contingency (10%)</strong></td>
+          <td>EGP 19,000</td>
+          <td>~$380</td>
+          <td>Buffer for unexpected costs</td>
+        </tr>
+        <tr style="background:rgba(232,80,10,0.06);">
+          <td><strong>Total Monthly Burn</strong></td>
+          <td><strong>EGP ~209,000</strong></td>
+          <td><strong>~$4,180</strong></td>
+          <td>Conservative Phase 1 burn rate</td>
+        </tr>
+      </table>
+
+      <h2>7.2 One-Time Startup Costs</h2>
+
+      <table class="report-table">
+        <tr>
+          <th>Item</th>
+          <th>Cost (EGP)</th>
+          <th>Notes</th>
+        </tr>
+        <tr>
+          <td>Hardware (laptops, monitors, devices)</td>
+          <td>EGP 250,000–350,000</td>
+          <td>3–4 dev laptops + 5–6 monitors + test devices</td>
+        </tr>
+        <tr>
+          <td>ONTRACK domain + brand setup</td>
+          <td>EGP 5,000</td>
+          <td>Domain registration, SSL, brand design assets</td>
+        </tr>
+        <tr>
+          <td>Legal entity / product registration</td>
+          <td>EGP 10,000–20,000</td>
+          <td>If registering ONTRACK as separate product entity</td>
+        </tr>
+        <tr>
+          <td>Security audit / pen test (pre-launch)</td>
+          <td>EGP 30,000–60,000</td>
+          <td>Before onboarding first paying clients with sensitive data</td>
+        </tr>
+        <tr>
+          <td>Autodesk Developer Registration / initial API costs</td>
+          <td>EGP 5,000</td>
+          <td>Autodesk Platform Services registration</td>
+        </tr>
+        <tr>
+          <td>First event / conference presence</td>
+          <td>EGP 20,000–40,000</td>
+          <td>Exhibition fee, travel, materials for 1 regional AECO event</td>
+        </tr>
+        <tr style="background:rgba(232,80,10,0.06);">
+          <td><strong>Total One-Time Capex</strong></td>
+          <td><strong>EGP 320,000–475,000</strong></td>
+          <td>~$6,400–9,500 USD</td>
+        </tr>
+      </table>
+
+      <h2>7.3 Total Startup Capital Required (May–Dec 2026)</h2>
+
+      <div class="stat-grid">
+        <div class="stat-card">
+          <div class="stat-num">EGP 1.67M</div>
+          <div class="stat-label">8-month operational burn (EGP 209K × 8)</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-num">EGP 400K</div>
+          <div class="stat-label">One-time startup capex (midpoint estimate)</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-num">EGP 2.07M</div>
+          <div class="stat-label">Total capital requirement — 8 months</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-num">~$41K</div>
+          <div class="stat-label">USD equivalent at 50 EGP/USD</div>
+        </div>
+      </div>
+
+      <div class="callout green">
+        <div class="callout-title">Capital Efficiency Note</div>
+        <p>EGP 2.07M (~$41K USD) is an extremely lean budget for launching a SaaS company globally. This is only achievable because: (1) the team already exists under KAITECH Holdings, (2) there is no office rent, (3) most costs are shared infrastructure already in place, and (4) Egyptian salary rates allow world-class technical talent at a fraction of Western market cost. This cost structure is a genuine competitive advantage.</p>
+      </div>
+
+      <h2>7.4 Revenue Forecast — May–December 2026</h2>
+
+      <table class="report-table">
+        <tr>
+          <th>Month</th>
+          <th>Milestone</th>
+          <th>Revenue (EGP)</th>
+          <th>Notes</th>
+        </tr>
+        <tr>
+          <td>May–Jun 2026</td>
+          <td>MVP development; no revenue</td>
+          <td>EGP 0</td>
+          <td>Build phase. Focus: ship MVP by June end.</td>
+        </tr>
+        <tr>
+          <td>Jul 2026</td>
+          <td>Internal pilot (KAITECH) — soft launch</td>
+          <td>EGP 0–20,000</td>
+          <td>Internal use = no commercial revenue, or internal charge-back</td>
+        </tr>
+        <tr>
+          <td>Aug 2026</td>
+          <td>Second pilot client signs Customization Partnership</td>
+          <td>EGP 30,000–60,000</td>
+          <td>Setup fee (~EGP 30K) + first month subscription (~EGP 20–30K)</td>
+        </tr>
+        <tr>
+          <td>Sep 2026</td>
+          <td>Pilot client active; first subscription month</td>
+          <td>EGP 20,000–40,000</td>
+          <td>Monthly recurring from pilot client(s)</td>
+        </tr>
+        <tr>
+          <td>Oct 2026</td>
+          <td>First external prospect demo; refine based on pilot feedback</td>
+          <td>EGP 25,000–50,000</td>
+          <td>Subscription revenue + potential 2nd setup fee</td>
+        </tr>
+        <tr>
+          <td>Nov 2026</td>
+          <td>2nd paying external client onboards</td>
+          <td>EGP 40,000–80,000</td>
+          <td>Two clients active; setup fees + subscriptions</td>
+        </tr>
+        <tr>
+          <td>Dec 2026</td>
+          <td>Pipeline for Q1 2027 built; year-end close</td>
+          <td>EGP 40,000–80,000</td>
+          <td>Monthly recurring from 2–3 active accounts</td>
+        </tr>
+        <tr style="background:rgba(42,125,79,0.06);">
+          <td><strong>Total Phase 1 Revenue</strong></td>
+          <td>Conservative</td>
+          <td><strong>EGP 155,000–330,000</strong></td>
+          <td>~$3,100–6,600 USD. Not breakeven — but real revenue validation.</td>
+        </tr>
+      </table>
+
+      <h2>7.5 Breakeven Analysis</h2>
+
+      <p>With a monthly burn of EGP 209,000, breakeven requires that monthly recurring revenue (MRR) matches costs. Here's what that looks like in clients:</p>
+
+      <table class="report-table">
+        <tr>
+          <th>Tier Mix Scenario</th>
+          <th>Clients Needed for Breakeven</th>
+          <th>Estimated Timeline</th>
+        </tr>
+        <tr>
+          <td>All Starter tier ($299/month = ~EGP 15K)</td>
+          <td>14 clients</td>
+          <td>Unrealistic — too many small clients for Phase 1</td>
+        </tr>
+        <tr>
+          <td>Mixed: 3 Growth + 2 Starter</td>
+          <td>5 accounts (~EGP 200K MRR)</td>
+          <td><strong>Target: Q2 2027</strong></td>
+        </tr>
+        <tr>
+          <td>1 Enterprise + 2 Growth</td>
+          <td>3 accounts (~EGP 220–250K MRR)</td>
+          <td><strong>Target: Q1 2027 (aggressive)</strong></td>
+        </tr>
+        <tr>
+          <td>1 Government/On-Prem + 1 Enterprise</td>
+          <td>2 accounts (~EGP 280–400K MRR)</td>
+          <td>Target: Q3 2027 (with longer sales cycle)</td>
+        </tr>
+      </table>
+
+      <div class="callout">
+        <div class="callout-title">Realistic Breakeven Target</div>
+        <p><strong>Q2 2027</strong> — approximately 12 months after the first paying client. With 4–5 active accounts including at least 2 at Growth or Enterprise tier, ONTRACK achieves operational cash-flow breakeven. This is aggressive but achievable given the KAITECH ecosystem relationships and the existing trusted client base.</p>
+      </div>
+
+      <h2>7.6 Long-Term Revenue Trajectory</h2>
+
+      <table class="report-table">
+        <tr>
+          <th>Year</th>
+          <th>ARR Target (USD)</th>
+          <th>ARR Target (EGP)</th>
+          <th>Accounts</th>
+          <th>Avg ACV</th>
+        </tr>
+        <tr>
+          <td>2026 (Phase 1)</td>
+          <td>$6,000–15,000</td>
+          <td>EGP 300K–750K</td>
+          <td>2–3</td>
+          <td>$3,000–7,500</td>
+        </tr>
+        <tr>
+          <td>2027 (Phase 2)</td>
+          <td>$100,000–200,000</td>
+          <td>EGP 5M–10M</td>
+          <td>8–12</td>
+          <td>$12,000–20,000</td>
+        </tr>
+        <tr>
+          <td>2028 (Phase 3)</td>
+          <td>$400,000–700,000</td>
+          <td>EGP 20M–35M</td>
+          <td>20–30</td>
+          <td>$20,000–28,000</td>
+        </tr>
+        <tr>
+          <td>2029</td>
+          <td>$1M–2M</td>
+          <td>EGP 50M–100M</td>
+          <td>40–60</td>
+          <td>$25,000–35,000</td>
+        </tr>
+        <tr>
+          <td>2030 (Phase 4)</td>
+          <td>$3M–5M</td>
+          <td>EGP 150M–250M</td>
+          <td>80–120</td>
+          <td>$38,000–50,000</td>
+        </tr>
+      </table>
+
+      <div class="callout gold">
+        <div class="callout-title">Why These Numbers Are Achievable</div>
+        <p>The ACV (Annual Contract Value) growth reflects a natural progression: early Growth tier clients ($8,400–14,400/year) lead to Enterprise upsells ($30,000–72,000/year). By 2028, the cross-sell ecosystem (KAICONNECT, ProBIM) adds 15–25% to every account's revenue contribution beyond the subscription. The benchmarking dataset and AI features (2028+) justify price increases and expansion into premium tiers. A single Enterprise government account in Saudi Arabia or UAE at $60,000–80,000/year moves the needle dramatically.</p>
+      </div>
+
+      <div class="page-nav">
+        <a href="08-marketing.html" class="page-nav-btn">Next: Marketing Strategy →</a>
+      </div>
+    </div>
+  </div>
+</div>
+<script src="sidebar.js"></script>
+</body>
+</html>

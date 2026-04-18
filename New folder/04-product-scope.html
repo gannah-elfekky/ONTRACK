@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>04 — Product Scope | ONTRACK Report</title>
+<link rel="stylesheet" href="shared.css">
+</head>
+<body>
+<div class="page-shell">
+  <nav class="sidebar" id="sidebar"></nav>
+  <div class="main-content">
+    <div class="page-header">
+      <div class="section-eyebrow">Section 04 — Product</div>
+      <h1>Product Scope,<br>Roadmap &amp; Priority</h1>
+      <p class="subtitle">From MVP to full platform — what to build when, and why. Includes the MoSCoW priority matrix and phased integration roadmap.</p>
+    </div>
+
+    <div class="content-body">
+
+      <h2>4.1 Product Architecture Overview</h2>
+      <p>ONTRACK is structured across four interconnected layers, each serving a distinct user persona while sharing a unified data model:</p>
+
+      <table class="report-table">
+        <tr>
+          <th>Layer</th>
+          <th>Primary User</th>
+          <th>Core Purpose</th>
+        </tr>
+        <tr>
+          <td><strong>Engineering Workflow Layer</strong></td>
+          <td>Engineers, BIM specialists, CAD operators</td>
+          <td>Task management inside engineering tools; time tracking; deliverable status</td>
+        </tr>
+        <tr>
+          <td><strong>Project Management Layer</strong></td>
+          <td>Project managers, discipline leads</td>
+          <td>Workload balancing, multi-project resource planning, delay detection, approvals</td>
+        </tr>
+        <tr>
+          <td><strong>Executive Intelligence Layer</strong></td>
+          <td>Directors, CEOs, General Managers</td>
+          <td>Portfolio health, profitability indicators, team benchmarking, forecasting</td>
+        </tr>
+        <tr>
+          <td><strong>KAITECH Ecosystem Layer</strong></td>
+          <td>ONTRACK platform (automated)</td>
+          <td>Cross-sell triggers, talent recommendations, skill gap detection, referral engine</td>
+        </tr>
+      </table>
+
+      <h2>4.2 MVP Scope (Phase 0: May – july 2026)</h2>
+
+      <div class="callout">
+        <div class="callout-title">MVP Philosophy</div>
+        <p>The MVP must be deployable, demonstrable, and immediately valuable to a pilot client — without being a complete product. The goal is to prove the core thesis: that ONTRACK can capture real engineering activity data and surface meaningful management intelligence. Every feature in MVP Phase 1 must directly serve this proof.</p>
+      </div>
+
+      <h3>MVP Feature Set</h3>
+
+      <table class="report-table">
+        <tr>
+          <th>Feature</th>
+          <th>Description</th>
+          <th>Priority</th>
+        </tr>
+        <tr>
+          <td><strong>Web Portal — Project Management Dashboard</strong></td>
+          <td>Central hub for project overview, task status, team list, project timelines</td>
+          <td><span class="pill pill-red">MUST</span></td>
+        </tr>
+        <tr>
+          <td><strong>Task Assignment System</strong></td>
+          <td>Assign tasks to engineers by discipline, deliverable, deadline. Status tracking (Not Started / In Progress / Submitted / Approved)</td>
+          <td><span class="pill pill-red">MUST</span></td>
+        </tr>
+        <tr>
+          <td><strong>Engineer Dashboard</strong></td>
+          <td>Personal task list, time logging, deliverable status, notification center</td>
+          <td><span class="pill pill-red">MUST</span></td>
+        </tr>
+        <tr>
+          <td><strong>Timesheet Module</strong></td>
+          <td>Manual + auto-capture timesheet. Hours by project, by task, by day. Export to CSV/PDF.</td>
+          <td><span class="pill pill-red">MUST</span></td>
+        </tr>
+        <tr>
+          <td><strong>Revit Plugin (MVP)</strong></td>
+          <td>Integration showing assigned tasks in Revit sidebar. Auto-starts timer when Revit is active on a project task.</td>
+          <td><span class="pill pill-red">MUST</span></td>
+        </tr>
+        <tr>
+          <td><strong>AutoCAD Plugin (MVP)</strong></td>
+          <td>Same as Revit — task visibility + activity detection</td>
+          <td><span class="pill pill-red">MUST</span></td>
+        </tr>
+        <tr>
+          <td><strong>Excel Integration</strong></td>
+          <td>Import/export of task lists, timesheets, resource plans from Excel. Bidirectional sync for firms still using Excel partially.</td>
+          <td><span class="pill pill-red">MUST</span></td>
+        </tr>
+        <tr>
+          <td><strong>Basic KPI Dashboard</strong></td>
+          <td>Team utilization %, tasks completed vs. planned, hours logged by project, overdue tasks list</td>
+          <td><span class="pill pill-red">MUST</span></td>
+        </tr>
+        <tr>
+          <td><strong>User Roles &amp; Permissions</strong></td>
+          <td>Admin / Project Manager / Engineer / Viewer roles with appropriate access levels</td>
+          <td><span class="pill pill-red">MUST</span></td>
+        </tr>
+        <tr>
+          <td><strong>Multi-Project Resource View</strong></td>
+          <td>Visual calendar/Gantt of all engineers across all projects — who is assigned where and when</td>
+          <td><span class="pill pill-blue">SHOULD</span></td>
+        </tr>
+        <tr>
+          <td><strong>Delay Alerts</strong></td>
+          <td>Automated flag when a task is overdue by more than X days; PM notification</td>
+          <td><span class="pill pill-blue">SHOULD</span></td>
+        </tr>
+        <tr>
+          <td><strong>Basic Analytics Reports</strong></td>
+          <td>Productivity report per engineer, per project. Exportable PDF. No AI yet.</td>
+          <td><span class="pill pill-blue">SHOULD</span></td>
+        </tr>
+        <tr>
+          <td><strong>Mobile App — Read-Only MVP</strong></td>
+          <td>iOS + Android. View-only executive dashboard: project statuses, team utilization, alerts.</td>
+          <td><span class="pill pill-gold">COULD</span></td>
+        </tr>
+        <tr>
+          <td><strong>Approval Workflow Engine</strong></td>
+          <td>Multi-stage task approval (Engineer → Lead → PM → Director). Bottleneck flagging.</td>
+          <td><span class="pill pill-gold">COULD</span></td>
+        </tr>
+      </table>
+
+      <h2>4.3 Version 2 Scope (Phase 2: Oct 2026 – Q2 2027)</h2>
+
+      <table class="report-table">
+        <tr>
+          <th>Feature</th>
+          <th>Description</th>
+          <th>Priority</th>
+        </tr>
+        <tr>
+          <td><strong>Rework &amp; Revision Tracking</strong></td>
+          <td>Detect drawing re-edits from AutoCAD/Revit version history. Count revision cycles per deliverable. Flag excessive rework.</td>
+          <td><span class="pill pill-red">MUST</span></td>
+        </tr>
+        <tr>
+          <td><strong>Civil 3D Integration</strong></td>
+          <td>Task visibility + time tracking for Civil 3D users (infrastructure, roads, drainage)</td>
+          <td><span class="pill pill-red">MUST</span></td>
+        </tr>
+        <tr>
+          <td><strong>Autodesk Construction Cloud (ACC) Integration</strong></td>
+          <td>Sync issues, submittals, RFIs from ACC into ONTRACK timeline; close coordination loop</td>
+          <td><span class="pill pill-red">MUST</span></td>
+        </tr>
+        <tr>
+          <td><strong>Executive Portfolio Dashboard</strong></td>
+          <td>CEO/Director view: all projects health, top risks, resource shortages, profitability indicators</td>
+          <td><span class="pill pill-red">MUST</span></td>
+        </tr>
+        <tr>
+          <td><strong>Burnout / Overload Detection</strong></td>
+          <td>Algorithm flags engineers consistently exceeding target utilization. Alert to PM and Director.</td>
+          <td><span class="pill pill-red">MUST</span></td>
+        </tr>
+        <tr>
+          <td><strong>Full Mobile App (iOS + Android)</strong></td>
+          <td>Executive KPIs, infographics, push alerts, portfolio summary, quick approvals</td>
+          <td><span class="pill pill-red">MUST</span></td>
+        </tr>
+        <tr>
+          <td><strong>Cross-Sell Recommendation Engine</strong></td>
+          <td>Trigger-based recommendations to KAICONNECT, ProBIM, BIM Staff within the dashboard UI</td>
+          <td><span class="pill pill-red">MUST</span></td>
+        </tr>
+        <tr>
+          <td><strong>HR Vacation Intelligence Module</strong></td>
+          <td>When engineer requests vacation, system analyzes project impact, flags deadline risk, suggests alternative window</td>
+          <td><span class="pill pill-blue">SHOULD</span></td>
+        </tr>
+        <tr>
+          <td><strong>Estimated vs. Actual Effort Comparison</strong></td>
+          <td>Planned hours vs. actual hours per task, deliverable, and project. Variance reporting.</td>
+          <td><span class="pill pill-blue">SHOULD</span></td>
+        </tr>
+        <tr>
+          <td><strong>Navisworks Integration</strong></td>
+          <td>Task tracking for coordination review sessions in Navisworks</td>
+          <td><span class="pill pill-blue">SHOULD</span></td>
+        </tr>
+        <tr>
+          <td><strong>Team Performance Benchmarking</strong></td>
+          <td>Internal benchmarks: compare discipline teams against each other and against project history</td>
+          <td><span class="pill pill-gold">COULD</span></td>
+        </tr>
+        <tr>
+          <td><strong>Department Productivity Trends</strong></td>
+          <td>Weekly/monthly trend lines per department. Identify improving vs. declining teams.</td>
+          <td><span class="pill pill-gold">COULD</span></td>
+        </tr>
+        <tr>
+          <td><strong>Security Hardening / SOC2 prep</strong></td>
+          <td>Encryption at rest, audit logs, penetration test, data isolation per client</td>
+          <td><span class="pill pill-red">MUST</span></td>
+        </tr>
+      </table>
+
+      <h2>4.4 Full Product Scope (Phase 3–4: 2028–2030)</h2>
+
+      <table class="report-table">
+        <tr>
+          <th>Feature / Module</th>
+          <th>Strategic Rationale</th>
+          <th>Status</th>
+        </tr>
+        <tr>
+          <td><strong>AI Manpower Forecasting Engine</strong></td>
+          <td>Predicts headcount needs 3–6 months out based on project pipeline and historical utilization patterns</td>
+          <td><span class="pill pill-gray">2028</span></td>
+        </tr>
+        <tr>
+          <td><strong>Predictive Delay Detection</strong></td>
+          <td>ML model trained on project history: flags projects likely to miss deadlines 4–6 weeks before they do</td>
+          <td><span class="pill pill-gray">2028</span></td>
+        </tr>
+        <tr>
+          <td><strong>Talent Recognition Engine</strong></td>
+          <td>Identifies top performers, promotable candidates, and flight risks based on productivity, accuracy, and consistency data</td>
+          <td><span class="pill pill-gray">2028</span></td>
+        </tr>
+        <tr>
+          <td><strong>Cost-of-Rework Calculator</strong></td>
+          <td>Translates revision cycles into dollar/EGP cost. Board-level reporting of rework waste.</td>
+          <td><span class="pill pill-gray">2028</span></td>
+        </tr>
+        <tr>
+          <td><strong>Cross-Client Benchmarking Dataset</strong></td>
+          <td>Anonymized industry benchmarks: "Your structural team's utilization is 12% below the industry average for firms of your size." Massive data moat.</td>
+          <td><span class="pill pill-gray">2029</span></td>
+        </tr>
+        <tr>
+          <td><strong>On-Premise Enterprise Version</strong></td>
+          <td>For government and data-sovereign clients. Containerized deployment (Docker/Kubernetes). Air-gapped option.</td>
+          <td><span class="pill pill-gray">2028</span></td>
+        </tr>
+        <tr>
+          <td><strong>Project Profitability Intelligence</strong></td>
+          <td>Real-time project margin tracking: fee vs. actual cost burned. Early warning for margin erosion.</td>
+          <td><span class="pill pill-gray">2027–28</span></td>
+        </tr>
+        <tr>
+          <td><strong>Open API / Marketplace</strong></td>
+          <td>Third-party developers can build ONTRACK integrations and sell them in an ONTRACK Marketplace. Revenue share model.</td>
+          <td><span class="pill pill-gray">2029–30</span></td>
+        </tr>
+        <tr>
+          <td><strong>Arabic Language Interface</strong></td>
+          <td>Full RTL Arabic UI for Saudi/Egyptian government clients. Critical for government tier.</td>
+          <td><span class="pill pill-gold">2027</span></td>
+        </tr>
+        <tr>
+          <td><strong>Digital Twin Integration</strong></td>
+          <td>Connect ONTRACK engineering activity to digital twin platforms (Bentley iTwin, Autodesk Tandem) for lifecycle intelligence</td>
+          <td><span class="pill pill-gray">2030+</span></td>
+        </tr>
+      </table>
+
+      <h2>4.5 MoSCoW Priority Summary</h2>
+
+      <div class="stat-grid">
+        <div class="stat-card">
+          <div class="stat-num" style="font-size:24px; color:var(--accent);">MUST</div>
+          <div class="stat-label">Core portal, task management, timesheet, Revit/AutoCAD/Excel integrations, basic KPIs — MVP launch requirements</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-num" style="font-size:24px; color:#4a90d9;">SHOULD</div>
+          <div class="stat-label">Delay alerts, multi-project resource view, basic analytics, rework tracking, ACC integration — Version 2 essentials</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-num" style="font-size:24px; color:var(--gold);">COULD</div>
+          <div class="stat-label">Mobile app, approval workflows, benchmarking, HR vacation module — high value, not blocking launch</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-num" style="font-size:24px; color:#888;">LATER</div>
+          <div class="stat-label">AI/ML engine, on-premise, marketplace, digital twin integration, Arabic UI — 2028–2030 strategic features</div>
+        </div>
+      </div>
+
+      <div class="page-nav">
+        <a href="05-competitive.html" class="page-nav-btn">Next: Competitive Analysis →</a>
+      </div>
+    </div>
+  </div>
+</div>
+<script src="sidebar.js"></script>
+</body>
+</html>

@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>06 — Operations & Team | ONTRACK Report</title>
+<link rel="stylesheet" href="shared.css">
+</head>
+<body>
+<div class="page-shell">
+  <nav class="sidebar" id="sidebar"></nav>
+  <div class="main-content">
+    <div class="page-header">
+      <div class="section-eyebrow">Section 06 — Operations</div>
+      <h1>Operations, Team<br>&amp; Organizational Structure</h1>
+      <p class="subtitle">The full operational blueprint — from the dual-leader model and functional areas to hiring roadmap, fixed assets, and workflow operating model.</p>
+    </div>
+
+    <div class="content-body">
+
+      <h2>6.1 Current Team (Launch State)</h2>
+
+      <table class="report-table">
+        <tr>
+          <th>Role</th>
+          <th>Function</th>
+          <th>Priority Focus Now</th>
+        </tr>
+        <tr>
+          <td><strong>2× Full-Stack Developers</strong></td>
+          <td>Web portal, backend API, database, integrations</td>
+          <td>Build MVP core portal, REST API, user auth, task system</td>
+        </tr>
+        <tr>
+          <td><strong>1× BIM Application Developer</strong></td>
+          <td>Revit/AutoCAD/Civil 3D plugin development (Autodesk API / Forge)</td>
+          <td>Build and ship Revit MVP plugin; AutoCAD plugin</td>
+        </tr>
+        <tr>
+          <td><strong>1× Native Mobile Developer (Kotlin)</strong></td>
+          <td>Android app; iOS via cross-platform framework</td>
+          <td>MVP read-only executive mobile app; escalate to full app in V2</td>
+        </tr>
+        <tr>
+          <td><strong>1× Support</strong></td>
+          <td>Customer support, onboarding assistance, issue triage</td>
+          <td>Build support playbooks; assist pilot client onboarding</td>
+        </tr>
+        <tr>
+          <td><strong>1× Operations</strong></td>
+          <td>Internal operations, process management, admin</td>
+          <td>Procurement, vendor management, team coordination</td>
+        </tr>
+        <tr>
+          <td><strong>1× Part-Time Tester</strong></td>
+          <td>QA testing, bug reporting</td>
+          <td>MVP test cycles; write test cases for integration plugins</td>
+        </tr>
+      </table>
+
+      <h2>6.2 Dual-Leader Structure — Authority &amp; Responsibility Division</h2>
+
+      <div class="callout">
+        <div class="callout-title">Operating Model: Two Leaders, Full Coverage</div>
+        <p>With a team of 7 and two company leaders who are new to many of these domains, the key is <strong>clear ownership boundaries</strong> that prevent overlap, gaps, and decision paralysis. Every functional area must have one definitive owner.</p>
+      </div>
+
+      <div class="two-col">
+        <div class="two-col-card" style="border-left: 4px solid var(--accent2);">
+          <h3 style="color:var(--accent2); margin-top:0;">Leader 1 — Technical Director</h3>
+          <p style="font-size:13px; color:var(--muted); margin-bottom:16px;">Owns everything that requires engineering, building, and technical infrastructure.</p>
+          <h4>Domains of Ownership</h4>
+          <ul style="padding-left:16px;">
+            <li style="font-size:14px; line-height:1.8; margin-bottom:4px; color:#2a2a2a;"><strong>R&amp;D:</strong> Product roadmap execution, sprint planning, technical architecture decisions</li>
+            <li style="font-size:14px; line-height:1.8; margin-bottom:4px; color:#2a2a2a;"><strong>Engineering Team:</strong> Day-to-day management of devs, BIM dev, mobile dev, tester</li>
+            <li style="font-size:14px; line-height:1.8; margin-bottom:4px; color:#2a2a2a;"><strong>Cloud Infrastructure:</strong> Hosting, DevOps, CI/CD pipelines, security hardening</li>
+            <li style="font-size:14px; line-height:1.8; margin-bottom:4px; color:#2a2a2a;"><strong>Integrations:</strong> Autodesk API strategy, partner API relationships</li>
+            <li style="font-size:14px; line-height:1.8; margin-bottom:4px; color:#2a2a2a;"><strong>Data Architecture:</strong> Database design, analytics engine, AI/ML roadmap</li>
+            <li style="font-size:14px; line-height:1.8; margin-bottom:4px; color:#2a2a2a;"><strong>Cybersecurity:</strong> Data protection, SOC2 readiness, compliance</li>
+            <li style="font-size:14px; line-height:1.8; margin-bottom:4px; color:#2a2a2a;"><strong> Hiring:</strong> Screen and evaluate all technical candidates</li>
+            <li style="font-size:14px; line-height:1.8; margin-bottom:4px; color:#2a2a2a;"><strong>QA Oversight:</strong> Release quality standards, tester management</li>
+          </ul>
+        </div>
+        <div class="two-col-card" style="border-left: 4px solid var(--accent);">
+          <h3 style="color:var(--accent); margin-top:0;">Leader 2 — Operations Director</h3>
+          <p style="font-size:13px; color:var(--muted); margin-bottom:16px;">Owns everything that requires client relationships, revenue generation, brand, and business function.</p>
+          <h4>Domains of Ownership</h4>
+          <ul style="padding-left:16px;">
+            <li style="font-size:14px; line-height:1.8; margin-bottom:4px; color:#2a2a2a;"><strong>R&amp;D:</strong> Product enhancements business requirements, sprint planning, Client customization meetings</li>
+            <li style="font-size:14px; line-height:1.8; margin-bottom:4px; color:#2a2a2a;"><strong>Sales &amp; Pitching:</strong> Lead all client discovery, demos, proposals, contract negotiations</li>
+            <li style="font-size:14px; line-height:1.8; margin-bottom:4px; color:#2a2a2a;"><strong>Marketing:</strong> Content strategy, LinkedIn, thought leadership, events, brand</li>
+            <li style="font-size:14px; line-height:1.8; margin-bottom:4px; color:#2a2a2a;"><strong>Finance:</strong> Budget management, invoicing, revenue tracking, financial reporting to KAITECH Holdings</li>
+            <li style="font-size:14px; line-height:1.8; margin-bottom:4px; color:#2a2a2a;"><strong>Cross-Sell Activation:</strong> Manage KAICONNECT, ProBIM, BIM Staff referral relationships</li>            
+            <li style="font-size:14px; line-height:1.8; margin-bottom:4px; color:#2a2a2a;"><strong>Hiring:</strong> Sales, marketing, support, operations roles</li>
+            <li style="font-size:14px; line-height:1.8; margin-bottom:4px; color:#2a2a2a;"><strong>Legal &amp; Contracts:</strong> Client agreements, NDAs, procurement, vendor contracts</li>
+          </ul>
+        </div>
+      </div>
+
+      <h2>6.3 All Functional Areas — Jobs to Be Done</h2>
+
+      <table class="report-table">
+        <tr>
+          <th>Area</th>
+          <th>Key Jobs</th>
+          <th>Owner</th>
+          <th>Priority</th>
+        </tr>
+        <tr>
+          <td><strong>Product R&amp;D</strong></td>
+          <td>Sprint planning, backlog management, feature definition, user research, QA cycles</td>
+          <td>Technical</td>
+          <td><span class="pill pill-red">Critical</span></td>
+        </tr>
+        <tr>
+          <td><strong>Engineering Infrastructure</strong></td>
+          <td>Cloud hosting (AWS/Azure), CI/CD, staging/production environments, uptime monitoring, backup</td>
+          <td>Technical</td>
+          <td><span class="pill pill-red">Critical</span></td>
+        </tr>
+        <tr>
+          <td><strong>Integrations</strong></td>
+          <td>Autodesk API partnerships, plugin distribution, integration testing, new platform onboarding</td>
+          <td>Technical</td>
+          <td><span class="pill pill-red">Critical</span></td>
+        </tr>
+        <tr>
+          <td><strong>Cybersecurity</strong></td>
+          <td>Data encryption, access controls, penetration testing, compliance (UAE, KSA data laws), audit logs</td>
+          <td>Technical</td>
+          <td><span class="pill pill-blue">High</span></td>
+        </tr>
+        <tr>
+          <td><strong>Sales &amp; Business Dev</strong></td>
+          <td>Lead generation, discovery calls, product demos, proposals, contract negotiation, closing</td>
+          <td>Operations</td>
+          <td><span class="pill pill-red">Critical</span></td>
+        </tr>
+        <tr>
+          <td><strong>Marketing &amp; Brand</strong></td>
+          <td>LinkedIn strategy, content calendar, thought leadership, event presence, website, case studies</td>
+          <td>Operations</td>
+          <td><span class="pill pill-blue">High</span></td>
+        </tr>
+        <tr>
+          <td><strong>Finance</strong></td>
+          <td>Budget tracking, invoicing, expense management, monthly financial report to KAITECH, tax compliance</td>
+          <td>Operations</td>
+          <td><span class="pill pill-red">Critical</span></td>
+        </tr>
+        <tr>
+          <td><strong>Client Success</strong></td>
+          <td>Onboarding, training, health monitoring, renewal outreach, feature request collection, NPS tracking</td>
+          <td>Operations (Support role)</td>
+          <td><span class="pill pill-blue">High</span></td>
+        </tr>
+        <tr>
+          <td><strong>Cross-Sell Ecosystem</strong></td>
+          <td>Activate KAICONNECT referrals, coordinate ProBIM enrollments, manage BIM Staff referral contracts</td>
+          <td>Operations</td>
+          <td><span class="pill pill-gold">Medium</span></td>
+        </tr>
+        <tr>
+          <td><strong>Hiring &amp; HR</strong></td>
+          <td>Job descriptions, screening, interviewing, onboarding new hires, performance reviews</td>
+          <td>Both (by domain)</td>
+          <td><span class="pill pill-gold">Medium</span></td>
+        </tr>
+        <tr>
+          <td><strong>Legal &amp; Contracts</strong></td>
+          <td>MSA templates, NDA management, SLA agreements, vendor contracts, IP protection</td>
+          <td>Operations</td>
+          <td><span class="pill pill-blue">High</span></td>
+        </tr>
+        <tr>
+          <td><strong>AECO Domain Intelligence</strong></td>
+          <td>Industry research, product-market fit validation, client workflow mapping, engineering standards knowledge</td>
+          <td>Both</td>
+          <td><span class="pill pill-blue">High</span></td>
+        </tr>
+      </table>
+
+      <s><h2>6.4 Hiring Roadmap</h2>
+
+      <h3>Immediate Priority Hires (Q3–Q4 2026)</h3>
+      <div class="callout blue">
+        <div class="callout-title">Hire #1 — UX/UI Designer (Full-Time or Contract)</div>
+        <p>The biggest risk to ONTRACK adoption is poor user experience. Engineers are opinionated about tools — if the interface is clunky, they will resist it. A dedicated designer is not a luxury; it is a strategic requirement. Hire this role before or simultaneous with MVP launch. Target: contract initially (EGP 8,000–15,000/month) converting to full-time.</p>
+      </div>
+      <div class="callout">
+        <div class="callout-title">Hire #2 — Full-Time QA/Test Engineer (replace part-time)</div>
+        <p>With 3 software integrations and a growing codebase, the part-time tester model is a technical debt accumulator. A full-time QA engineer who builds automated test suites is essential before onboarding paying clients who depend on uptime.</p>
+      </div>
+
+      <h3>Next Hires (Q1–Q2 2027 — Post-First-Revenue)</h3>
+      <table class="report-table">
+        <tr>
+          <th>Role</th>
+          <th>Timing</th>
+          <th>Rationale</th>
+          <th>Est. Salary</th>
+        </tr>
+        <tr>
+          <td><strong>Enterprise Sales Manager (MENA)</strong></td>
+          <td>Q1 2027</td>
+          <td>Both founders cannot maintain product + business development simultaneously. Dedicated sales muscle for GCC market.</td>
+          <td>EGP 25–35K/month + commission</td>
+        </tr>
+        <tr>
+          <td><strong>Customer Success Manager</strong></td>
+          <td>Q1 2027</td>
+          <td>Client retention is the core business metric in SaaS. A dedicated CS role prevents churn and drives upsell.</td>
+          <td>EGP 18–25K/month</td>
+        </tr>
+        <tr>
+          <td><strong>3rd Full-Stack Developer</strong></td>
+          <td>Q2 2027</td>
+          <td>Product velocity will be bottlenecked with 2 devs once Version 2 scope begins. Hire before the backlog becomes critical.</td>
+          <td>EGP 20–30K/month</td>
+        </tr>
+        <tr>
+          <td><strong>Marketing Specialist</strong></td>
+          <td>Q2 2027</td>
+          <td>LinkedIn content, case study production, event marketing — Operations Director cannot sustain this alone at scale.</td>
+          <td>EGP 12–18K/month</td>
+        </tr>
+        <tr>
+          <td><strong>AECO Domain Consultant (Part-Time)</strong></td>
+          <td>Q1 2027</td>
+          <td>A senior AECO industry veteran who validates product decisions, opens doors, and validates ONTRACK in client conversations.</td>
+          <td>EGP 10–15K/month (part-time)</td>
+        </tr>
+      </table>
+      <h2>6.5 Fixed Assets Budget</h2>
+
+      <table class="report-table">
+        <tr>
+          <th>Item</th>
+          <th>Qty</th>
+          <th>Estimated Cost (EGP)</th>
+          <th>Notes</th>
+        </tr>
+        <tr>
+          <td>Developer Laptops (high-spec)</td>
+          <td>3–4</td>
+          <td>EGP 35,000–55,000 each</td>
+          <td>16GB+ RAM, SSD — Revit/AutoCAD API development requires power</td>
+        </tr>
+        <tr>
+          <td>External Monitors (27" 4K)</td>
+          <td>5–6</td>
+          <td>EGP 8,000–15,000 each</td>
+          <td>Dual-monitor for developers is productivity multiplier</td>
+        </tr>
+        <tr>
+          <td>Mobile Test Devices (iOS + Android)</td>
+          <td>2–3</td>
+          <td>EGP 12,000–20,000 total</td>
+          <td>iPhone + Samsung flagships for mobile app testing</td>
+        </tr>
+        <tr>
+          <td>Hardware Total Estimate</td>
+          <td>—</td>
+          <td><strong>EGP 220,000–350,000</strong></td>
+          <td>One-time capex</td>
+        </tr>
+      </table>
+
+      <table class="report-table">
+        <tr>
+          <th>SaaS / Software Tool</th>
+          <th>Monthly Cost (USD)</th>
+          <th>Notes</th>
+        </tr>
+        <tr>
+          <td>AWS / Azure Cloud Hosting</td>
+          <td>$300–800</td>
+          <td>Scale with client count; start small</td>
+        </tr>
+        <tr>
+          <td>Autodesk Developer Account + API Access</td>
+          <td>$0–100</td>
+          <td>Developer program free; some APIs have usage fees</td>
+        </tr>
+        <tr>
+          <td>GitHub Team / GitLab</td>
+          <td>$20–50</td>
+          <td>Source control, CI/CD pipelines</td>
+        </tr>
+        <tr>
+          <td>Figma (Design)</td>
+          <td>$30–50</td>
+          <td>UI/UX prototyping</td>
+        </tr>
+        <tr>
+          <td>Jira / Linear (Internal PM)</td>
+          <td>$20–40</td>
+          <td>Ironic but effective for managing the product team</td>
+        </tr>
+        <tr>
+          <td>HubSpot CRM (Starter)</td>
+          <td>$45–90</td>
+          <td>Sales pipeline, client contact management</td>
+        </tr>
+        <tr>
+          <td>Notion (Docs/Wiki)</td>
+          <td>$16–32</td>
+          <td>Internal knowledge base, product specs, meeting notes</td>
+        </tr>
+        <tr>
+          <td>AI Subscriptions (Claude/GPT Enterprise)</td>
+          <td>$100–200</td>
+          <td>Internal productivity; coding assistance, writing</td>
+        </tr>
+        <tr>
+          <td>Security Tools (Cloudflare, monitoring)</td>
+          <td>$50–200</td>
+          <td>DDoS protection, uptime monitoring, SSL</td>
+        </tr>
+        <tr>
+          <td>Domain + Email (Google Workspace)</td>
+          <td>$30–60</td>
+          <td>Professional email, shared drives</td>
+        </tr>
+        <tr>
+          <td><strong>Total Monthly Tools</strong></td>
+          <td><strong>~$600–1,600/month</strong></td>
+          <td>~EGP 30,000–80,000/month</td>
+        </tr>
+      </table></s>
+
+
+      <h2>6.6 Workflow Operating Model</h2>
+
+      <div class="callout blue">
+        <div class="callout-title">The Full Client Journey</div>
+        <p>Every client interaction follows a defined, repeatable sequence that protects deal quality, manages expectations, and creates upsell momentum.</p>
+      </div>
+
+      <table class="report-table">
+        <tr>
+          <th>Stage</th>
+          <th>Activities</th>
+          <th>Owner</th>
+          <th>Outcome</th>
+        </tr>
+        <tr>
+          <td><strong>1. Lead</strong></td>
+          <td>LinkedIn content, referrals, event connections, outbound outreach to AECO firms</td>
+          <td>Operations</td>
+          <td>Warm contact enters CRM</td>
+        </tr>
+        <tr>
+          <td><strong>2. Discovery</strong></td>
+          <td>30-minute discovery call — understand firm size, tools used, pain points, decision-maker structure</td>
+          <td>Operations</td>
+          <td>Qualified or disqualified; meeting booked</td>
+        </tr>
+        <tr>
+          <td><strong>3. Demo</strong></td>
+          <td>Live product demo tailored to their workflow. Show the CEO dashboard, the rework detection, the mobile app. Focus on their specific pain.</td>
+          <td>Operations (demo) + Technical (technical Q&amp;A)</td>
+          <td>Proposal requested</td>
+        </tr>
+        <tr>
+          <td><strong>4. Proposal</strong></td>
+          <td>Custom proposal: recommended tier, customization scope, implementation timeline, pricing options (monthly vs. annual)</td>
+          <td>Operations</td>
+          <td>Signed contract or negotiation</td>
+        </tr>
+        <tr>
+          <td><strong>5. Contract</strong></td>
+          <td>MSA + SLA + data processing agreement signed. Setup fee invoiced.</td>
+          <td>Operations + Legal</td>
+          <td>Revenue recognized; implementation begins</td>
+        </tr>
+        <tr>
+          <td><strong>6. Onboarding</strong></td>
+          <td>Organization structure configured, users imported, projects created, integrations installed (with BIM developer on-call). 2-day training program.</td>
+          <td>Support + Technical</td>
+          <td>Platform live; client's team operational</td>
+        </tr>
+        <tr>
+          <td><strong>7. Implementation</strong></td>
+          <td>First 30 days: daily/weekly check-ins. Issues resolved. Custom configurations finalized.</td>
+          <td>Support + Operations</td>
+          <td>Client self-sufficient; health score established</td>
+        </tr>
+        <tr>
+          <td><strong>8. Support &amp; Retention</strong></td>
+          <td>Ongoing support within SLA. Monthly check-in calls. Feature request collection. Usage monitoring.</td>
+          <td>Support</td>
+          <td>High NPS; renewal probability maintained</td>
+        </tr>
+        <tr>
+          <td><strong>9. Upsell</strong></td>
+          <td>Identify upgrade opportunities: more users, higher tier, new modules, KAICONNECT/ProBIM cross-sell triggered by platform alerts</td>
+          <td>Operations</td>
+          <td>Expanded contract; additional revenue</td>
+        </tr>
+        <tr>
+          <td><strong>10. Renewal</strong></td>
+          <td>90 days before renewal: executive business review, ROI documentation, next-year roadmap preview</td>
+          <td>Operations</td>
+          <td>Renewed contract; ideally upgraded</td>
+        </tr>
+        <tr>
+          <td><strong>11. Product Feedback Loop</strong></td>
+          <td>Client feature requests, pain points, usage analytics fed back into product roadmap prioritization</td>
+          <td>Operations → Technical</td>
+          <td>Product improvement; client loyalty deepened</td>
+        </tr>
+      </table>
+
+      <div class="page-nav">
+        <a href="07-financials.html" class="page-nav-btn">Next: Financial Overview →</a>
+      </div>
+    </div>
+  </div>
+</div>
+<script src="sidebar.js"></script>
+</body>
+</html>

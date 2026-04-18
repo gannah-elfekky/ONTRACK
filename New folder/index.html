@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ONTRACK — Strategic Business Report | KAITECH Holdings</title>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink: #0a0d14;
+    --paper: #f5f3ee;
+    --accent: #e8500a;
+    --accent2: #1a3a6e;
+    --gold: #c9a84c;
+    --muted: #6b6b6b;
+    --border: rgba(10,13,20,0.12);
+  }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    background: var(--ink);
+    color: var(--paper);
+    font-family: 'DM Sans', sans-serif;
+    min-height: 100vh;
+    overflow-x: hidden;
+  }
+
+  /* GRID BG */
+  .grid-bg {
+    position: fixed; inset: 0; z-index: 0;
+    background-image:
+      linear-gradient(rgba(255,255,255,0.03) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255,255,255,0.03) 1px, transparent 1px);
+    background-size: 60px 60px;
+    pointer-events: none;
+  }
+
+  /* NOISE OVERLAY */
+  .noise {
+    position: fixed; inset: 0; z-index: 1;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.04'/%3E%3C/svg%3E");
+    pointer-events: none; opacity: 0.5;
+  }
+
+  /* NAV */
+  nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 20px 60px;
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+    backdrop-filter: blur(20px);
+    background: rgba(10,13,20,0.7);
+  }
+  .nav-logo {
+    font-family: 'Syne', sans-serif;
+    font-weight: 800; font-size: 18px;
+    letter-spacing: 0.05em;
+  }
+  .nav-logo span { color: var(--accent); }
+  .nav-links { display: flex; gap: 32px; }
+  .nav-links a {
+    color: rgba(245,243,238,0.6);
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    transition: color 0.2s;
+  }
+  .nav-links a:hover { color: var(--paper); }
+
+  /* HERO */
+  .hero {
+    position: relative; z-index: 10;
+    min-height: 100vh;
+    display: flex; flex-direction: column;
+    justify-content: center; align-items: flex-start;
+    padding: 140px 60px 80px;
+    max-width: 1400px; margin: 0 auto;
+  }
+
+  .kaitech-tag {
+    display: inline-flex; align-items: center; gap: 10px;
+    border: 1px solid rgba(232,80,10,0.4);
+    border-radius: 2px;
+    padding: 6px 16px;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 40px;
+    animation: fadeUp 0.8s ease both;
+  }
+  .kaitech-tag::before {
+    content: '';
+    width: 6px; height: 6px;
+    background: var(--accent);
+    border-radius: 50%;
+    animation: pulse 2s ease infinite;
+  }
+  @keyframes pulse {
+    0%,100%{opacity:1} 50%{opacity:0.3}
+  }
+
+  h1 {
+    font-family: 'Syne', sans-serif;
+    font-size: clamp(72px, 10vw, 140px);
+    font-weight: 800;
+    line-height: 0.88;
+    letter-spacing: -0.03em;
+    margin-bottom: 32px;
+    animation: fadeUp 0.9s 0.1s ease both;
+  }
+  h1 .accent-word { color: var(--accent); }
+  h1 .dim-word { color: rgba(245,243,238,0.25); }
+
+  .hero-sub {
+    max-width: 680px;
+    font-size: 18px;
+    line-height: 1.65;
+    color: rgba(245,243,238,0.6);
+    margin-bottom: 60px;
+    font-weight: 300;
+    animation: fadeUp 1s 0.2s ease both;
+  }
+
+  .hero-meta {
+    display: flex; align-items: center; gap: 48px;
+    animation: fadeUp 1s 0.3s ease both;
+  }
+  .meta-item { display: flex; flex-direction: column; gap: 4px; }
+  .meta-label {
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: rgba(245,243,238,0.35);
+  }
+  .meta-value {
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--paper);
+  }
+  .meta-divider {
+    width: 1px; height: 40px;
+    background: rgba(255,255,255,0.1);
+  }
+
+  /* SECTION NAVIGATION GRID */
+  .sections-grid {
+    position: relative; z-index: 10;
+    max-width: 1400px; margin: 0 auto;
+    padding: 40px 60px 120px;
+  }
+  .sections-title {
+    font-family: 'Syne', sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: rgba(245,243,238,0.35);
+    margin-bottom: 40px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+  }
+
+  .section-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2px;
+  }
+
+  .s-card {
+    position: relative;
+    background: rgba(255,255,255,0.02);
+    border: 1px solid rgba(255,255,255,0.06);
+    padding: 36px;
+    cursor: pointer;
+    text-decoration: none;
+    color: inherit;
+    display: block;
+    transition: background 0.3s, border-color 0.3s;
+    overflow: hidden;
+  }
+  .s-card::before {
+    content: '';
+    position: absolute; bottom: 0; left: 0; right: 0;
+    height: 2px;
+    background: var(--accent);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.3s;
+  }
+  .s-card:hover {
+    background: rgba(232,80,10,0.05);
+    border-color: rgba(232,80,10,0.3);
+  }
+  .s-card:hover::before { transform: scaleX(1); }
+
+  .s-card-num {
+    font-family: 'Syne', sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.15em;
+    color: var(--accent);
+    margin-bottom: 16px;
+  }
+  .s-card-title {
+    font-family: 'Syne', sans-serif;
+    font-size: 17px;
+    font-weight: 700;
+    line-height: 1.3;
+    margin-bottom: 12px;
+    color: var(--paper);
+  }
+  .s-card-desc {
+    font-size: 13px;
+    color: rgba(245,243,238,0.45);
+    line-height: 1.6;
+  }
+  .s-card-arrow {
+    position: absolute; bottom: 24px; right: 24px;
+    font-size: 20px;
+    color: rgba(245,243,238,0.2);
+    transition: color 0.3s, transform 0.3s;
+  }
+  .s-card:hover .s-card-arrow {
+    color: var(--accent);
+    transform: translate(3px, -3px);
+  }
+
+  /* MARKET NUMBERS STRIP */
+  .market-strip {
+    position: relative; z-index: 10;
+    border-top: 1px solid rgba(255,255,255,0.06);
+    border-bottom: 1px solid rgba(255,255,255,0.06);
+    background: rgba(26,58,110,0.15);
+    padding: 40px 60px;
+    display: flex; justify-content: center; gap: 80px;
+    flex-wrap: wrap;
+    margin-bottom: 0;
+  }
+  .mkt-stat { text-align: center; }
+  .mkt-num {
+    font-family: 'Syne', sans-serif;
+    font-size: 42px;
+    font-weight: 800;
+    color: var(--gold);
+    display: block;
+    line-height: 1;
+    margin-bottom: 8px;
+  }
+  .mkt-label {
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: rgba(245,243,238,0.45);
+  }
+
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(24px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  /* FOOTER */
+  footer {
+    position: relative; z-index: 10;
+    border-top: 1px solid rgba(255,255,255,0.06);
+    padding: 30px 60px;
+    display: flex; align-items: center; justify-content: space-between;
+    font-size: 12px;
+    color: rgba(245,243,238,0.3);
+  }
+
+  @media(max-width:900px) {
+    nav { padding: 16px 24px; }
+    .nav-links { display: none; }
+    .hero { padding: 120px 24px 60px; }
+    .sections-grid { padding: 24px 24px 60px; }
+    .section-cards { grid-template-columns: 1fr; }
+    .market-strip { padding: 32px 24px; gap: 40px; }
+    footer { padding: 24px; flex-direction: column; gap: 8px; }
+  }
+</style>
+</head>
+<body>
+<div class="grid-bg"></div>
+<div class="noise"></div>
+
+<nav>
+  <div class="nav-logo">KAI<span>TECH</span> HOLDINGS</div>
+  <div class="nav-links">
+    <a href="01-strategy.html">Strategy</a>
+    <a href="03-business-model.html">Business Model</a>
+    <a href="05-competitive.html">Competitors</a>
+    <a href="07-financials.html">Financials</a>
+    <a href="09-learning.html">Learning Hub</a>
+  </div>
+</nav>
+
+<section class="hero">
+  <div class="kaitech-tag">Confidential Strategic Report — April 2026</div>
+  <h1>
+    ON<span class="accent-word">TRACK</span><br>
+    <span class="dim-word">AECO</span><br>
+    Intelligence
+  </h1>
+  <p class="hero-sub">
+    A McKinsey-grade strategic blueprint for launching and scaling ONTRACK — the world's first engineering-native operational intelligence platform for Architecture, Engineering, Construction &amp; Operations firms. Built under KAITECH Holdings.
+  </p>
+  <div class="hero-meta">
+    <div class="meta-item">
+      <span class="meta-label">Report Type</span>
+      <span class="meta-value">Strategic Business Blueprint</span>
+    </div>
+    <div class="meta-divider"></div>
+    <div class="meta-item">
+      <span class="meta-label">Prepared For</span>
+      <span class="meta-value">KAITECH Holdings Leadership</span>
+    </div>
+    <div class="meta-divider"></div>
+    <div class="meta-item">
+      <span class="meta-label">Horizon</span>
+      <span class="meta-value">2026 – 2030</span>
+    </div>
+    <div class="meta-divider"></div>
+    <div class="meta-item">
+      <span class="meta-label">Classification</span>
+      <span class="meta-value">Confidential</span>
+    </div>
+  </div>
+</section>
+
+<div class="market-strip">
+  <div class="mkt-stat">
+    <span class="mkt-num">$11.7B</span>
+    <span class="mkt-label">AEC Software Market 2024</span>
+  </div>
+  <div class="mkt-stat">
+    <span class="mkt-num">9.5%</span>
+    <span class="mkt-label">CAGR to 2033</span>
+  </div>
+  <div class="mkt-stat">
+    <span class="mkt-num">$337B</span>
+    <span class="mkt-label">Middle East Construction 2024</span>
+  </div>
+  <div class="mkt-stat">
+    <span class="mkt-num">43%</span>
+    <span class="mkt-label">AECO Firms Suffer Integration Failure</span>
+  </div>
+  <div class="mkt-stat">
+    <span class="mkt-num">$83B</span>
+    <span class="mkt-label">Saudi Projects Awarded 2024</span>
+  </div>
+</div>
+
+<section class="sections-grid">
+  <div class="sections-title">— Report Sections</div>
+  <div class="section-cards">
+
+    <a href="01-strategy.html" class="s-card">
+      <div class="s-card-num">01</div>
+      <div class="s-card-title">Strategic Business Concept &amp; Value Proposition</div>
+      <div class="s-card-desc">What ONTRACK is, why it will dominate, the "why now" thesis, and the full strategic differentiation framework.</div>
+      <div class="s-card-arrow">↗</div>
+    </a>
+
+    <a href="02-vision.html" class="s-card">
+      <div class="s-card-num">02</div>
+      <div class="s-card-title">Vision, Mission &amp; Strategic Objectives</div>
+      <div class="s-card-desc">World-class mission statements, core values, and short / medium / long-term objectives mapped to execution milestones.</div>
+      <div class="s-card-arrow">↗</div>
+    </a>
+
+    <a href="03-business-model.html" class="s-card">
+      <div class="s-card-num">03</div>
+      <div class="s-card-title">Business Model &amp; Revenue Architecture</div>
+      <div class="s-card-desc">SaaS pricing tiers, per-seat models, enterprise contracts, cross-selling engine, and full monetization stack.</div>
+      <div class="s-card-arrow">↗</div>
+    </a>
+
+    <a href="04-product-scope.html" class="s-card">
+      <div class="s-card-num">04</div>
+      <div class="s-card-title">Product Scope &amp; Roadmap</div>
+      <div class="s-card-desc">MVP to full product scope, priority matrix (MoSCoW), integration roadmap, and phased feature release plan.</div>
+      <div class="s-card-arrow">↗</div>
+    </a>
+
+    <a href="05-competitive.html" class="s-card">
+      <div class="s-card-num">05</div>
+      <div class="s-card-title">Competitive Analysis &amp; Market Positioning</div>
+      <div class="s-card-desc">Deep-dive on Procore, Deltek, Newforma, BIM Track, Revizto, Autodesk ACC, Jira, Monday — and where ONTRACK wins.</div>
+      <div class="s-card-arrow">↗</div>
+    </a>
+
+    <a href="06-operations.html" class="s-card">
+      <div class="s-card-num">06</div>
+      <div class="s-card-title">Operations, Team &amp; Org Structure</div>
+      <div class="s-card-desc">Hiring roadmap, role definitions, dual-leader structure, workflow model, and all operational requirements with budget.</div>
+      <div class="s-card-arrow">↗</div>
+    </a>
+
+    <a href="07-financials.html" class="s-card">
+      <div class="s-card-num">07</div>
+      <div class="s-card-title">Financial Overview &amp; Projections</div>
+      <div class="s-card-desc">May–Dec 2026 burn rate, salary model, cloud costs, hardware budget, revenue forecast, and breakeven scenarios.</div>
+      <div class="s-card-arrow">↗</div>
+    </a>
+
+    <a href="08-marketing.html" class="s-card">
+      <div class="s-card-num">08</div>
+      <div class="s-card-title">Marketing Strategy &amp; Go-To-Market</div>
+      <div class="s-card-desc">PESTEL, STP model, 7Ps marketing mix, LinkedIn authority strategy, founder-led sales, and MENA regional GTM.</div>
+      <div class="s-card-arrow">↗</div>
+    </a>
+
+    <a href="09-learning.html" class="s-card">
+      <div class="s-card-num">09</div>
+      <div class="s-card-title">Founder Learning Roadmap</div>
+      <div class="s-card-desc">Curated books, courses, podcasts, certifications, and channels for both founders across leadership, SaaS, AECO, sales, and tech.</div>
+      <div class="s-card-arrow">↗</div>
+    </a>
+
+  </div>
+</section>
+
+<footer>
+  <div>© 2026 KAITECH Holdings — ONTRACK Strategic Report. Confidential &amp; Proprietary.</div>
+  <div>Prepared April 2026</div>
+</footer>
+
+</body>
+</html>

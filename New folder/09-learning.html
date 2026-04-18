@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>09 — Learning Roadmap | ONTRACK Report</title>
+<link rel="stylesheet" href="shared.css">
+<style>
+.resource-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 16px;
+  margin: 20px 0;
+}
+.resource-card {
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  padding: 20px;
+  background: white;
+}
+.resource-type {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+.resource-type.book { color: var(--accent2); }
+.resource-type.course { color: var(--accent); }
+.resource-type.podcast { color: var(--green); }
+.resource-type.youtube { color: #c00; }
+.resource-type.article { color: var(--gold); }
+.resource-type.cert { color: #7b2d8b; }
+.resource-title {
+  font-family: 'Syne', sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  margin-bottom: 6px;
+  color: var(--ink);
+  line-height: 1.3;
+}
+.resource-desc {
+  font-size: 12.5px;
+  line-height: 1.6;
+  color: #555;
+}
+.resource-who {
+  margin-top: 10px;
+  font-size: 11px;
+  font-weight: 600;
+  padding: 2px 8px;
+  border-radius: 2px;
+  display: inline-block;
+}
+.for-tech { background: rgba(26,58,110,0.08); color: var(--accent2); }
+.for-ops { background: rgba(232,80,10,0.08); color: var(--accent); }
+.for-both { background: rgba(42,125,79,0.08); color: var(--green); }
+.learn-section {
+  border-top: 2px solid var(--ink);
+  margin-top: 48px;
+  padding-top: 32px;
+}
+.learn-section:first-of-type { border-top: none; margin-top: 0; padding-top: 0; }
+.learn-header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+.learn-icon {
+  width: 44px; height: 44px;
+  background: var(--ink);
+  color: var(--gold);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  border-radius: 4px;
+  flex-shrink: 0;
+}
+.learn-title {
+  font-family: 'Syne', sans-serif;
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--ink);
+  margin: 0;
+}
+.learn-subtitle {
+  font-size: 13px;
+  color: var(--muted);
+  margin: 4px 0 0;
+}
+</style>
+</head>
+<body>
+<div class="page-shell">
+  <nav class="sidebar" id="sidebar"></nav>
+  <div class="main-content">
+    <div class="page-header">
+      <div class="section-eyebrow">Section 09 — Growth</div>
+      <h1>Founder Learning<br>Roadmap</h1>
+      <p class="subtitle">A curated, section-by-section learning plan for both founders — covering every domain you need to be effective in. Start here. Keep coming back.</p>
+    </div>
+
+    <div class="content-body">
+
+      <div class="callout blue">
+        <div class="callout-title">How to Use This Section</div>
+        <p>This is your personal curriculum for the next 18 months. You don't need to read everything at once — that's not how learning compounds. Instead: <strong>pick one book from each section per quarter</strong>, listen to the podcasts during commutes or workouts, and watch the YouTube channels when a specific problem demands it. The goal is <em>applied learning</em> — reading something and immediately connecting it to a real challenge you're facing with ONTRACK.</p>
+        <br>
+        <p><span class="resource-who for-tech">T</span> = Especially valuable for Technical Leader &nbsp; <span class="resource-who for-ops">O</span> = Especially valuable for Operations Leader &nbsp; <span class="resource-who for-both">B</span> = Both founders should engage with this</p>
+      </div>
+
+      <div class="learn-section">
+        <div class="learn-header">
+          <div class="learn-icon">🏗️</div>
+          <div>
+            <div class="learn-title">AECO Industry &amp; Digital Transformation</div>
+            <div class="learn-subtitle">Understand the industry you're serving at a level deeper than most of your clients</div>
+          </div>
+        </div>
+        <div class="resource-grid">
+          <div class="resource-card">
+            <div class="resource-type book">📖 Book</div>
+            <div class="resource-title">The Construction Industry in the Fourth Industrial Revolution — Paul Wits</div>
+            <div class="resource-desc">Explores how BIM, AI, and digital twins are transforming construction management. Gives you the vocabulary and frameworks to speak credibly with senior AECO leaders.</div>
+            <span class="resource-who for-both">Both Founders</span>
+          </div>
+          <div class="resource-card">
+            <div class="resource-type book">📖 Book</div>
+            <div class="resource-title">BIM Handbook: A Guide to Building Information Modeling — Chuck Eastman et al.</div>
+            <div class="resource-desc">The definitive academic and practical reference for BIM. You don't need to read it cover-to-cover — use it as a reference to understand what your BIM developer and AECO clients are dealing with.</div>
+            <span class="resource-who for-tech">Technical Leader</span>
+          </div>
+          <div class="resource-card">
+            <div class="resource-type podcast">🎙️ Podcast</div>
+            <div class="resource-title">ConTechCrew — JB Knowledge Technologies</div>
+            <div class="resource-desc">Weekly podcast covering construction technology trends, software reviews, and digital transformation in the AECO industry. Keeps you current on what the market is thinking about.</div>
+            <span class="resource-who for-both">Both Founders</span>
+          </div>
+          <div class="resource-card">
+            <div class="resource-type podcast">🎙️ Podcast</div>
+            <div class="resource-title">Digital Builder — Autodesk</div>
+            <div class="resource-desc">Hosted by Eric Thomas, covers digital construction, BIM workflows, and technology adoption. Excellent for understanding Autodesk's ecosystem — the infrastructure ONTRACK integrates with.</div>
+            <span class="resource-who for-both">Both Founders</span>
+          </div>
+          <div class="resource-card">
+            <div class="resource-type youtube">▶ YouTube</div>
+            <div class="resource-title">AEC Tech — Autodesk, Revit Pure, Architecture 2030</div>
+            <div class="resource-desc">Channels covering BIM workflows, Revit tutorials, and AECO technology trends. Watch these to understand what your users experience daily inside their tools.</div>
+            <span class="resource-who for-tech">Technical Leader</span>
+          </div>
+          <div class="resource-card">
+            <div class="resource-type article">📄 Report</div>
+            <div class="resource-title">McKinsey Global Institute: "Reinventing Construction" (2017, still highly cited)</div>
+            <div class="resource-desc">Foundational report on construction productivity problem. Use it in sales conversations: "McKinsey found that construction productivity has barely grown in 50 years — ONTRACK is the solution." <a href="https://www.mckinsey.com/capabilities/operations/our-insights/reinventing-construction-through-a-productivity-revolution" target="_blank">Read free at McKinsey.com ↗</a></div>
+            <span class="resource-who for-both">Both Founders</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="learn-section">
+        <div class="learn-header">
+          <div class="learn-icon">🚀</div>
+          <div>
+            <div class="learn-title">Startup Operations &amp; Company Building</div>
+            <div class="learn-subtitle">How to build a company while also building a product — the operational fundamentals that keep startups from failing</div>
+          </div>
+        </div>
+        <div class="resource-grid">
+          <div class="resource-card">
+            <div class="resource-type book">📖 Book</div>
+            <div class="resource-title">The Lean Startup — Eric Ries</div>
+            <div class="resource-desc">The foundational text on building startups through validated learning, MVPs, and rapid iteration. The "build-measure-learn" loop is exactly what ONTRACK's Phase 1 should follow.</div>
+            <span class="resource-who for-both">Both Founders</span>
+          </div>
+          <div class="resource-card">
+            <div class="resource-type book">📖 Book</div>
+            <div class="resource-title">Zero to One — Peter Thiel</div>
+            <div class="resource-desc">On building monopolies by doing something genuinely new. ONTRACK's "category creation" strategy aligns precisely with Thiel's framework. Read to sharpen the "why now, why us, why this" pitch.</div>
+            <span class="resource-who for-both">Both Founders</span>
+          </div>
+          <div class="resource-card">
+            <div class="resource-type book">📖 Book</div>
+            <div class="resource-title">The Hard Thing About Hard Things — Ben Horowitz</div>
+            <div class="resource-desc">Brutally honest account of running a startup. No-BS guidance on hiring, firing, managing people, and making hard decisions. Essential reading for first-time founders.</div>
+            <span class="resource-who for-both">Both Founders</span>
+          </div>
+          <div class="resource-card">
+            <div class="resource-type podcast">🎙️ Podcast</div>
+            <div class="resource-title">How I Built This — Guy Raz (NPR)</div>
+            <div class="resource-desc">Interviews with founders of companies like Airbnb, Slack, and Warby Parker. The pattern recognition from hundreds of founder stories is invaluable for navigating your own early challenges.</div>
+            <span class="resource-who for-both">Both Founders</span>
+          </div>
+          <div class="resource-card">
+            <div class="resource-type podcast">🎙️ Podcast</div>
+            <div class="resource-title">Lenny's Podcast — Lenny Rachitsky</div>
+            <div class="resource-desc">Deep conversations with product and growth leaders at top SaaS companies. Especially useful for understanding product-market fit, growth channels, and retention strategies.</div>
+            <span class="resource-who for-ops">Operations Leader</span>
+          </div>
+          <div class="resource-card">
+            <div class="resource-type book">📖 Book</div>
+            <div class="resource-title">Traction — Gabriel Weinberg &amp; Justin Mares</div>
+            <div class="resource-desc">The 19 channels for acquiring customers and a framework (Bullseye) for identifying which ones work for your specific business. Use this to prioritize ONTRACK's go-to-market channels systematically.</div>
+            <span class="resource-who for-ops">Operations Leader</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="learn-section">
+        <div class="learn-header">
+          <div class="learn-icon">📦</div>
+          <div>
+            <div class="learn-title">Product Management &amp; SaaS Product Strategy</div>
+            <div class="learn-subtitle">How to define, build, and evolve a SaaS product that users love and pay for</div>
+          </div>
+        </div>
+        <div class="resource-grid">
+          <div class="resource-card">
+            <div class="resource-type book">📖 Book</div>
+            <div class="resource-title">Inspired: How to Create Tech Products Customers Love — Marty Cagan</div>
+            <div class="resource-desc">The definitive book on modern product management. Teaches how to discover what customers truly need, how to prioritize ruthlessly, and how to work with engineering teams effectively.</div>
+            <span class="resource-who for-both">Both Founders</span>
+          </div>
+          <div class="resource-card">
+            <div class="resource-type book">📖 Book</div>
+            <div class="resource-title">Continuous Discovery Habits — Teresa Torres</div>
+            <div class="resource-desc">How to make customer research a weekly practice, not a quarterly project. Teaches structured methods for discovering product opportunities that translate directly to ONTRACK feature decisions.</div>
+            <span class="resource-who for-ops">Operations Leader</span>
+          </div>
+          <div class="resource-card">
+            <div class="resource-type book">📖 Book</div>
+            <div class="resource-title">Shape Up — Ryan Singer (free online, Basecamp)</div>
+            <div class="resource-desc">A practical methodology for shipping features without Scrum overhead. Especially relevant for small teams. <a href="https://basecamp.com/shapeup" target="_blank">Free at basecamp.com/shapeup ↗</a></div>
+            <span class="resource-who for-tech">Technical Leader</span>
+          </div>
+          <div class="resource-card">
+            <div class="resource-type course">🎓 Course</div>
+            <div class="resource-title">Product Strategy — Reforge</div>
+            <div class="resource-desc">Reforge courses are used by product leaders at Airbnb, Spotify, and Google. Their Product Strategy and Growth courses are the best in the industry. Expensive (~$2,000) but worth it. <a href="https://www.reforge.com" target="_blank">reforge.com ↗</a></div>
+            <span class="resource-who for-both">Both Founders</span>
+          </div>
+          <div class="resource-card">
+            <div class="resource-type youtube">▶ YouTube</div>
+            <div class="resource-title">Y Combinator YouTube Channel</div>
+            <div class="resource-desc">The best free startup education in the world. "How to Start a Startup" lecture series, founder interviews, and talks on product, growth, and fundraising from the most successful startup accelerator. <a href="https://www.youtube.com/@ycombinator" target="_blank">youtube.com/@ycombinator ↗</a></div>
+            <span class="resource-who for-both">Both Founders</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="learn-section">
+        <div class="learn-header">
+          <div class="learn-icon">💰</div>
+          <div>
+            <div class="learn-title">SaaS Finance &amp; Business Metrics</div>
+            <div class="learn-subtitle">The numbers that define a SaaS business — and how to track, improve, and communicate them</div>
+          </div>
+        </div>
+        <div class="resource-grid">
+          <div class="resource-card">
+            <div class="resource-type book">📖 Book</div>
+            <div class="resource-title">Scaling Up — Verne Harnish</div>
+            <div class="resource-desc">A comprehensive operational framework for scaling a business. Covers people, strategy, execution, and cash — all four simultaneously. Practical tools: one-page strategic plan, quarterly priorities.</div>
+            <span class="resource-who for-both">Both Founders</span>
+          </div>
+          <div class="resource-card">
+            <div class="resource-type article">📄 Resource</div>
+            <div class="resource-title">SaaS Metrics 2.0 — David Skok (for entrepreneurs blog)</div>
+            <div class="resource-desc">The most comprehensive free guide to SaaS financial metrics: MRR, ARR, Churn, LTV, CAC, CAC Payback Period, NRR. Bookmark this. Read it quarterly. <a href="https://www.forentrepreneurs.com/saas-metrics-2/" target="_blank">Read free ↗</a></div>
+            <span class="resource-who for-ops">Operations Leader</span>
+          </div>
+          <div class="resource-card">
+            <div class="resource-type podcast">🎙️ Podcast</div>
+            <div class="resource-title">SaaStr Podcast — Jason Lemkin</div>
+            <div class="resource-desc">Jason Lemkin is the world's foremost SaaS growth expert. Episodes on pricing, enterprise sales, customer success, and fundraising. Especially useful episodes: "Getting to $1M ARR" and "The 5 Ways SaaS Companies Die."</div>
+            <span class="resource-who for-both">Both Founders</span>
+          </div>
+          <div class="resource-card">
+            <div class="resource-type book">📖 Book</div>
+            <div class="resource-title">Financial Intelligence — Karen Berman &amp; Joe Knight</div>
+            <div class="resource-desc">If you're not a finance background founder, this is the essential primer on financial statements, cash flow management, and the numbers that matter. Non-technical and highly readable.</div>
+            <span class="resource-who for-ops">Operations Leader</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="learn-section">
+        <div class="learn-header">
+          <div class="learn-icon">🤝</div>
+          <div>
+            <div class="learn-title">Enterprise Sales, Negotiation &amp; Pitching Large Clients</div>
+            <div class="learn-subtitle">How to sell to directors and CEOs of engineering firms — the consultative, high-stakes approach</div>
+          </div>
+        </div>
+        <div class="resource-grid">
+          <div class="resource-card">
+            <div class="resource-type book">📖 Book</div>
+            <div class="resource-title">SPIN Selling — Neil Rackham</div>
+            <div class="resource-desc">The research-backed framework for complex B2B sales. SPIN (Situation, Problem, Implication, Need-Payoff) questions are exactly what you need in discovery calls with AECO firm directors. This is your sales bible.</div>
+            <span class="resource-who for-ops">Operations Leader</span>
+          </div>
+          <div class="resource-card">
+            <div class="resource-type book">📖 Book</div>
+            <div class="resource-title">Never Split the Difference — Chris Voss</div>
+            <div class="resource-desc">FBI hostage negotiator Chris Voss's framework for negotiation. "Tactical empathy," mirroring, and calibrated questions translate directly to enterprise contract negotiations and pricing discussions.</div>
+            <span class="resource-who for-both">Both Founders</span>
+          </div>
+          <div class="resource-card">
+            <div class="resource-type book">📖 Book</div>
+            <div class="resource-title">The Challenger Sale — Matthew Dixon &amp; Brent Adamson</div>
+            <div class="resource-desc">Teaches you to lead client conversations by teaching them something new about their business — rather than asking about needs. The "Challenger" rep is the highest performer. This is exactly the approach for ONTRACK demos.</div>
+            <span class="resource-who for-ops">Operations Leader</span>
+          </div>
+          <div class="resource-card">
+            <div class="resource-type course">🎓 Course</div>
+            <div class="resource-title">Pitch Anything — Oren Klaff (Book + Online Course)</div>
+            <div class="resource-desc">A neurological approach to pitching — how to frame your pitch to trigger the right brain responses. The STRONG framework is directly applicable to ONTRACK enterprise sales pitches.</div>
+            <span class="resource-who for-ops">Operations Leader</span>
+          </div>
+          <div class="resource-card">
+            <div class="resource-type youtube">▶ YouTube</div>
+            <div class="resource-title">Alex Hormozi — YouTube</div>
+            <div class="resource-desc">Brutally practical content on offers, sales, and business value creation. His "100M Offers" framework is directly applicable to structuring ONTRACK's Customization Partnership and enterprise packages.</div>
+            <span class="resource-who for-ops">Operations Leader</span>
+          </div>
+          <div class="resource-card">
+            <div class="resource-type book">📖 Book</div>
+            <div class="resource-title">From Impossible to Inevitable — Aaron Ross &amp; Jason Lemkin</div>
+            <div class="resource-desc">How to build a predictable outbound sales engine in a SaaS company. The "Predictable Revenue" methodology taught by the Salesforce VP who built their outbound process.</div>
+            <span class="resource-who for-ops">Operations Leader</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="learn-section">
+        <div class="learn-header">
+          <div class="learn-icon">👥</div>
+          <div>
+            <div class="learn-title">Leadership, Hiring &amp; Engineering Management</div>
+            <div class="learn-subtitle">How to lead a technical team, hire right the first time, and build a high-performance culture</div>
+          </div>
+        </div>
+        <div class="resource-grid">
+          <div class="resource-card">
+            <div class="resource-type book">📖 Book</div>
+            <div class="resource-title">High Output Management — Andy Grove (Intel CEO)</div>
+            <div class="resource-desc">The most influential book on engineering management ever written. Covers 1:1 meetings, leverage, decision-making, and performance reviews. Every engineering manager in Silicon Valley has read this.</div>
+            <span class="resource-who for-tech">Technical Leader</span>
+          </div>
+          <div class="resource-card">
+            <div class="resource-type book">📖 Book</div>
+            <div class="resource-title">An Elegant Puzzle: Systems of Engineering Management — Will Larson</div>
+            <div class="resource-desc">Practical systems for managing engineering teams at startups and scale-ups. Covers hiring, team sizing, project management, and the specific challenges of technical leadership.</div>
+            <span class="resource-who for-tech">Technical Leader</span>
+          </div>
+          <div class="resource-card">
+            <div class="resource-type book">📖 Book</div>
+            <div class="resource-title">Who: The A Method for Hiring — Geoff Smart</div>
+            <div class="resource-desc">A rigorous, research-backed methodology for hiring the right people. The biggest startup killer is bad hires — this book teaches you to hire with the precision of a McKinsey partner.</div>
+            <span class="resource-who for-both">Both Founders</span>
+          </div>
+          <div class="resource-card">
+            <div class="resource-type book">📖 Book</div>
+            <div class="resource-title">Radical Candor — Kim Scott</div>
+            <div class="resource-desc">How to give direct, caring feedback to team members. Teaches the framework for building a culture where people improve through honest conversation — not office politics or avoidance.</div>
+            <span class="resource-who for-both">Both Founders</span>
+          </div>
+          <div class="resource-card">
+            <div class="resource-type podcast">🎙️ Podcast</div>
+            <div class="resource-title">The Engineering Leadership Podcast — Pat Kua</div>
+            <div class="resource-desc">Interviews with engineering leaders on team management, technical strategy, and organizational design. Relevant for the Technical Leader managing the ONTRACK development team.</div>
+            <span class="resource-who for-tech">Technical Leader</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="learn-section">
+        <div class="learn-header">
+          <div class="learn-icon">☁️</div>
+          <div>
+            <div class="learn-title">Cloud Scaling, DevOps &amp; SaaS Infrastructure</div>
+            <div class="learn-subtitle">How to build infrastructure that scales from 10 to 10,000 users without rebuilding everything</div>
+          </div>
+        </div>
+        <div class="resource-grid">
+          <div class="resource-card">
+            <div class="resource-type book">📖 Book</div>
+            <div class="resource-title">Designing Data-Intensive Applications — Martin Kleppmann</div>
+            <div class="resource-desc">The essential technical reference for building systems that handle real data at scale. Covers databases, data pipelines, consistency, and reliability. The Technical Leader should have read this before V2 launch.</div>
+            <span class="resource-who for-tech">Technical Leader</span>
+          </div>
+          <div class="resource-card">
+            <div class="resource-type course">🎓 Course</div>
+            <div class="resource-title">AWS Solutions Architect — Official AWS Training / A Cloud Guru</div>
+            <div class="resource-desc">If hosting on AWS (recommended), this certification gives you the architecture knowledge to make intelligent infrastructure decisions and oversee cloud costs effectively. <a href="https://aws.amazon.com/training/" target="_blank">aws.amazon.com/training ↗</a></div>
+            <span class="resource-who for-tech">Technical Leader</span>
+          </div>
+          <div class="resource-card">
+            <div class="resource-type book">📖 Book</div>
+            <div class="resource-title">The Phoenix Project — Gene Kim</div>
+            <div class="resource-desc">A novel about DevOps transformation — the fictional narrative makes it highly readable. Teaches the principles of continuous delivery, deployment automation, and cross-functional collaboration between dev and ops.</div>
+            <span class="resource-who for-tech">Technical Leader</span>
+          </div>
+          <div class="resource-card">
+            <div class="resource-type article">📄 Resource</div>
+            <div class="resource-title">AWS Well-Architected Framework (free documentation)</div>
+            <div class="resource-desc">Amazon's framework for building secure, reliable, high-performing, efficient, and cost-optimized cloud infrastructure. Five pillars that should guide every ONTRACK architecture decision. <a href="https://aws.amazon.com/architecture/well-architected/" target="_blank">Read free ↗</a></div>
+            <span class="resource-who for-tech">Technical Leader</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="learn-section">
+        <div class="learn-header">
+          <div class="learn-icon">🔒</div>
+          <div>
+            <div class="learn-title">Cybersecurity &amp; On-Premise Deployment</div>
+            <div class="learn-subtitle">Protecting client data and understanding what enterprise and government clients need</div>
+          </div>
+        </div>
+        <div class="resource-grid">
+          <div class="resource-card">
+            <div class="resource-type book">📖 Book</div>
+            <div class="resource-title">The Web Application Hacker's Handbook — Stuttard &amp; Pinto</div>
+            <div class="resource-desc">Comprehensive guide to web application security vulnerabilities and how to prevent them. The Technical Leader should understand OWASP Top 10 cold — clients will ask about your security posture.</div>
+            <span class="resource-who for-tech">Technical Leader</span>
+          </div>
+          <div class="resource-card">
+            <div class="resource-type cert">🏅 Certification</div>
+            <div class="resource-title">CompTIA Security+ / AWS Security Specialty</div>
+            <div class="resource-desc">Security certifications that are recognized by enterprise and government procurement teams. When a Saudi government client asks "what security certifications does your team hold?" — having an answer matters.</div>
+            <span class="resource-who for-tech">Technical Leader</span>
+          </div>
+          <div class="resource-card">
+            <div class="resource-type article">📄 Resource</div>
+            <div class="resource-title">SOC 2 Compliance Guide — Vanta / Drata (free guides)</div>
+            <div class="resource-desc">SOC 2 Type II compliance is becoming expected by large enterprise clients. Understanding what it requires helps you architect ONTRACK to be SOC 2-ready from the start, rather than retrofitting later. <a href="https://www.vanta.com/collection/soc-2" target="_blank">vanta.com ↗</a></div>
+            <span class="resource-who for-tech">Technical Leader</span>
+          </div>
+          <div class="resource-card">
+            <div class="resource-type article">📄 Resource</div>
+            <div class="resource-title">Docker and Kubernetes Official Documentation</div>
+            <div class="resource-desc">On-premise deployment (Phase 4) will require containerized packaging of ONTRACK. Learning Docker and Kubernetes now means the codebase is designed for containerization from the start. <a href="https://docs.docker.com" target="_blank">docs.docker.com ↗</a></div>
+            <span class="resource-who for-tech">Technical Leader</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="learn-section">
+        <div class="learn-header">
+          <div class="learn-icon">🧠</div>
+          <div>
+            <div class="learn-title">Communication, Influence &amp; Professional Presence</div>
+            <div class="learn-subtitle">How to command a room, write clearly, and build the credibility that enterprise clients expect</div>
+          </div>
+        </div>
+        <div class="resource-grid">
+          <div class="resource-card">
+            <div class="resource-type book">📖 Book</div>
+            <div class="resource-title">The McKinsey Way — Ethan Rasiel</div>
+            <div class="resource-desc">How McKinsey consultants structure problems, communicate findings, and build client trust. The MECE principle and pyramid principle are directly applicable to your client proposals and executive presentations.</div>
+            <span class="resource-who for-ops">Operations Leader</span>
+          </div>
+          <div class="resource-card">
+            <div class="resource-type book">📖 Book</div>
+            <div class="resource-title">Talk Like TED — Carmine Gallo</div>
+            <div class="resource-desc">Deconstructs the 9 public speaking secrets behind the world's most compelling talks. Essential before your first conference presentation or investor pitch.</div>
+            <span class="resource-who for-both">Both Founders</span>
+          </div>
+          <div class="resource-card">
+            <div class="resource-type book">📖 Book</div>
+            <div class="resource-title">Building a StoryBrand — Donald Miller</div>
+            <div class="resource-desc">A framework for clarifying your brand message so customers understand it instantly. Transforms how you write website copy, LinkedIn posts, and sales emails. The "hero's journey" applied to marketing.</div>
+            <span class="resource-who for-ops">Operations Leader</span>
+          </div>
+          <div class="resource-card">
+            <div class="resource-type course">🎓 Course</div>
+            <div class="resource-title">Public Speaking — Toastmasters International</div>
+            <div class="resource-desc">Join a Toastmasters club. It's inexpensive, meets weekly, and provides real practice with feedback. A founder who can confidently command a room of AECO executives is dramatically more effective than one who can't.</div>
+            <span class="resource-who for-both">Both Founders</span>
+          </div>
+          <div class="resource-card">
+            <div class="resource-type book">📖 Book</div>
+            <div class="resource-title">Thinking, Fast and Slow — Daniel Kahneman</div>
+            <div class="resource-desc">Understanding how clients actually make decisions (emotional system 1 vs. rational system 2) makes you a dramatically better salesperson, product designer, and leader. One of the most important books written in the last 30 years.</div>
+            <span class="resource-who for-both">Both Founders</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="callout green" style="margin-top:48px;">
+        <div class="callout-title">30-Day Learning Sprint — Where to Start</div>
+        <p>If you're starting from zero today, this is your first month:</p>
+        <br>
+        <p><strong>Week 1:</strong> The Lean Startup (Ries) — understand the MVP philosophy you're living<br>
+        <strong>Week 2:</strong> SPIN Selling (Rackham) — prepare for your first client discovery calls<br>
+        <strong>Week 3:</strong> SaaS Metrics 2.0 (Skok, free online) — know your numbers before you pitch investors or board<br>
+        <strong>Week 4:</strong> McKinsey "Reinventing Construction" report — speak the language of your target market's biggest challenge</p>
+        <br>
+        <p>Subscribe to podcasts today: SaaStr + ConTechCrew + How I Built This — listen while you commute, exercise, or cook. 30 minutes of podcast a day compounds into 180 hours of education per year.</p>
+      </div>
+
+      <div class="page-nav">
+        <a href="index.html" class="page-nav-btn">← Back to Overview</a>
+      </div>
+    </div>
+  </div>
+</div>
+<script src="sidebar.js"></script>
+</body>
+</html>
